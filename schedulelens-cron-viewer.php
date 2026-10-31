@@ -3,7 +3,7 @@
  * Plugin Name: ScheduleLens - Cron Viewer & Manager
  * Plugin URI: https://devmonowar.github.io/schedulelens-cron-viewer/
  * Description: See all scheduled jobs, catch overdue tasks, run or pause events, and check cron health - lightweight, admin-only, 100% free.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Monowar Hossain
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SCHEDULELENS_VERSION', '1.0.1' );
+define( 'SCHEDULELENS_VERSION', '1.0.2' );
 define( 'SCHEDULELENS_SLUG', 'schedulelens-cron-viewer' );
 define( 'SCHEDULELENS_FILE', __FILE__ );
 define( 'SCHEDULELENS_PATH', plugin_dir_path( __FILE__ ) );
