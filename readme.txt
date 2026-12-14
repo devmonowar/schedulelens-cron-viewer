@@ -2,9 +2,9 @@
 Contributors: kstmonowar
 Tags: cron, wp-cron, cron job manager, missed schedule, scheduled posts
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ ScheduleLens makes one kind of outbound request: a loopback GET to your own site
 
 == Changelog ==
 
+= 1.0.3 =
+* Tested with WordPress 7.2. No functional changes.
+
 = 1.0.2 =
 * Tested with WordPress 7.1.4. No functional changes.
 * Tooling: development dependencies updated to fix two security advisories.
@@ -100,6 +103,9 @@ ScheduleLens makes one kind of outbound request: a loopback GET to your own site
 Stores paused jobs list, last 100 log rows, custom intervals, and 3 settings in wp_options (autoload=no). Auto-prunes log after 3/7/14 days (default 7). No personal data stored. No external requests except a loopback GET to your own site for health check. All data deleted on uninstall if enabled in Settings.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Compatibility release for WordPress 7.2. No settings change needed.
 
 = 1.0.2 =
 Compatibility release for WordPress 7.1.4. No settings change needed.
